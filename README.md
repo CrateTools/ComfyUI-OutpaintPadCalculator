@@ -1,5 +1,5 @@
 <img width="1435" height="809" alt="outpaint pad calculator" src="https://github.com/user-attachments/assets/a5c39126-6be4-4031-a4a6-2e2d4ef65507" />
-
+<img width="1408" height="760" alt="2" src="https://github.com/user-attachments/assets/768ce6c6-69c8-4626-83d8-e7e35c7b2733" />
 ## What it does
 
 Give it an image and a target aspect ratio. It reads the image size internally
