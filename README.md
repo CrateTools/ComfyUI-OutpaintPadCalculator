@@ -1,14 +1,6 @@
 <img width="1435" height="809" alt="outpaint pad calculator" src="https://github.com/user-attachments/assets/a5c39126-6be4-4031-a4a6-2e2d4ef65507" />
 # Outpaint Pad Calculator
 
-A ComfyUI custom node that calculates centered padding values for outpainting
-an image to a target aspect ratio — without scaling the original image.
-
-**Developer:** CrateTools
-**License:** MIT — fully open source and free for commercial use.
-
----
-
 ## What it does
 
 Give it an image and a target aspect ratio. It reads the image size internally
