@@ -1,5 +1,4 @@
 <img width="1435" height="809" alt="outpaint pad calculator" src="https://github.com/user-attachments/assets/a5c39126-6be4-4031-a4a6-2e2d4ef65507" />
-# Outpaint Pad Calculator
 
 ## What it does
 
