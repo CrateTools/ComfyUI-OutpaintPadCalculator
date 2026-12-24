@@ -31,9 +31,7 @@ axis that needs it, so your original pixels stay intact.
 
 1. Navigate to your ComfyUI custom nodes folder:
 
-2. Clone this repository: git clone https://github.com/CrateTools/OutpaintPadCalculator.git
-
-(Or download into `ComfyUI\custom_nodes\OutpaintPadCalculator`.)
+2. Create `ComfyUI\custom_nodes\OutpaintPadCalculator` folder
 
 3. Make sure the folder contains `__init__.py`. ComfyUI only loads directories
 that have one.
