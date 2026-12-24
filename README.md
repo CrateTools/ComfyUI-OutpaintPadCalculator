@@ -38,9 +38,6 @@ that have one.
 
 4. Restart ComfyUI.
 
-If you have **ComfyUI-Manager** installed, just click **Restart** in the
-Manager panel. Otherwise close and relaunch ComfyUI.
-
 ---
 
 ## Usage
