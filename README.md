@@ -1,5 +1,6 @@
 <img width="1341" height="436" alt="Gemini_Generated_Image_be51fc857a03ca76" src="https://github.com/user-attachments/assets/6b6b34e2-80c4-4c0f-a999-5bab4dd21493" />
 <img width="1435" height="809" alt="outpaint pad calculator" src="https://github.com/user-attachments/assets/a5c39126-6be4-4031-a4a6-2e2d4ef65507" />
+<img width="1534" height="456" alt="arrow" src="https://github.com/user-attachments/assets/4d947b95-5430-4851-b816-ebc342bafa14" />
 <img width="1408" height="760" alt="2" src="https://github.com/user-attachments/assets/768ce6c6-69c8-4626-83d8-e7e35c7b2733" />
 ## What it does
 
